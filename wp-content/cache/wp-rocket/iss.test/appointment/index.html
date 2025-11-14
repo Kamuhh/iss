@@ -1,0 +1,939 @@
+<br />
+<b>Notice</b>:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>kc-lang</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in <b>C:\laragon\www\iss\wp-includes\functions.php</b> on line <b>6121</b><br />
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<title>Appointment &#8211; Intrasalud</title>
+<link data-rocket-preload as="style" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" rel="preload">
+<link href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" media="print" onload="this.media=&#039;all&#039;" rel="stylesheet">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%20Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap"></noscript>
+<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Intrasalud &raquo; Feed" href="http://iss.test/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Intrasalud &raquo; Feed de los comentarios" href="http://iss.test/comments/feed/" />
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='http://iss.test/wp-includes/css/dist/block-library/style.min.css?ver=6.8.3' media='all' />
+<style id='safe-svg-svg-icon-style-inline-css'>
+.safe-svg-cover{text-align:center}.safe-svg-cover .safe-svg-inside{display:inline-block;max-width:100%}.safe-svg-cover svg{fill:currentColor;height:100%;max-height:100%;max-width:100%;width:100%}
+
+</style>
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link data-minify="1" rel='stylesheet' id='hello-elementor-css' href='http://iss.test/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/reset.css?ver=1762969041' media='all' />
+<link data-minify="1" rel='stylesheet' id='hello-elementor-theme-style-css' href='http://iss.test/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/theme.css?ver=1762969041' media='all' />
+<link data-minify="1" rel='stylesheet' id='hello-elementor-header-footer-css' href='http://iss.test/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=1762969041' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='http://iss.test/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.33.0' media='all' />
+<link rel='stylesheet' id='elementor-post-68-css' href='http://iss.test/wp-content/uploads/elementor/css/post-68.css?ver=1763060186' media='all' />
+
+
+<script src="http://iss.test/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="http://iss.test/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="http://iss.test/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="http://iss.test/wp-json/wp/v2/pages/8" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://iss.test/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.3" />
+<link rel="canonical" href="http://iss.test/appointment/" />
+<link rel='shortlink' href='http://iss.test/?p=8' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="http://iss.test/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fiss.test%2Fappointment%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="http://iss.test/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fiss.test%2Fappointment%2F&#038;format=xml" />
+<meta name="pluginBASEURL" content="http://iss.test/wp-content/plugins/kivicare-clinic-management-system/" /><meta name="pluginPREFIX" content="kiviCare_" /><meta name="pluginMediaPath" content="http://iss.test/wp-content/uploads/kiviCare_lang" /><meta name="google-signin-client_id" content="" />            <script> document.documentElement.style.setProperty("--primary", '#004d80');</script>
+            <meta name="generator" content="Elementor 3.33.0; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="icon" href="http://iss.test/wp-content/uploads/2025/09/cropped-Logo-RRSS-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="http://iss.test/wp-content/uploads/2025/09/cropped-Logo-RRSS-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="http://iss.test/wp-content/uploads/2025/09/cropped-Logo-RRSS-180x180.jpg" />
+<meta name="msapplication-TileImage" content="http://iss.test/wp-content/uploads/2025/09/cropped-Logo-RRSS-270x270.jpg" />
+<meta name="generator" content="WP Rocket 3.19.4" data-wpr-features="wpr_minify_js wpr_minify_css wpr_preload_links wpr_desktop" /></head>
+<body class="wp-singular page-template-default page page-id-8 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-68">
+
+
+<a class="skip-link screen-reader-text" href="#content">Ir al contenido</a>
+
+<header data-rocket-location-hash="850cf22885667477ecd3a508c747b3a2" id="site-header" class="site-header dynamic-header ">
+	<div data-rocket-location-hash="7754815016fe58cf68b1aaeadad52f03" class="header-inner">
+		<div data-rocket-location-hash="14976759205ec1201d3c3f09aa3f3e9b" class="site-branding show-title">
+							<div class="site-title show">
+					<a href="http://iss.test/" title="Inicio" rel="home">
+						Intrasalud					</a>
+				</div>
+							<p class="site-description show">
+					Telemedicina				</p>
+					</div>
+
+					</div>
+</header>
+
+<main data-rocket-location-hash="22955c2c6e6f626a8d912ec6bc9147cf" id="content" class="site-main post-8 page type-page status-publish hentry">
+
+			<div data-rocket-location-hash="84b48d35ce1bf2b04ec3435843a6cc40" class="page-header">
+			<h1 class="entry-title">Appointment</h1>		</div>
+	
+	<div data-rocket-location-hash="65df79cf2c1096997cc65fbe9ebd67f2" class="page-content">
+		<link data-minify="1" rel='stylesheet' id='kc_book_appointment-css' href='http://iss.test/wp-content/cache/min/1/wp-content/plugins/kivicare-clinic-management-system/assets/css/book-appointment.css?ver=1762969047' media='' />
+<div data-rocket-location-hash="7b1686b3cb09228e80f4205d5afcff51" class="kivi-widget" id="kivi-appointment-widget-3e7af481-9963-4acc-9175-8197514c3846">
+        
+    <div class="container-fluid d-none" id="kivicare-widget-main-content" dir=''>
+        <div class="widget-layout" id="widgetOrders">
+                        <div class="iq-card iq-card-lg iq-bg-primary widget-tabs" style="overflow: hidden;">
+                <ul class="tab-list mb-2" id="kivicare-animate-ul">
+                                            <li class="tab-item active" data-check="false">
+                            <a class="tab-link" href="#doctor" data-iq-toggle="tab" data-iq-tab="prevent" id="doctor-tab">
+    <span class="sidebar-heading-text">Elige tu doctor</span>
+    <p> Selecciona un doctor específico para realizar tu servicio </p>
+</a>                        </li>
+                                                <li class="tab-item " data-check="false">
+                            <a class="tab-link" href="#category" data-iq-toggle="tab" data-iq-tab="prevent" id="category-tab">
+    <span class="sidebar-heading-text">Servicios del Doctor</span>
+    <p> Por favor selecciona un servicio de las opciones abajo </p>
+</a>
+                        </li>
+                                                <li class="tab-item " data-check="false">
+                            <a class="tab-link" href="#date-time" data-iq-toggle="tab" data-iq-tab="prevent" id="date-time-tab">
+    <span class="sidebar-heading-text"> Seleccionar fecha y hora </span>
+    <p> Selecciona una fecha para ver los horarios disponibles </p>
+</a>                        </li>
+                                                <li class="tab-item " data-check="false">
+                            <a class="tab-link" href="#file-uploads-custom" data-iq-toggle="tab" data-iq-tab="prevent" id="file-uploads-custom-tab">
+    <span class="sidebar-heading-text"> Datos adicionales de la cita </span>
+    <p> Sube archivos y descripción de la cita </p>
+</a>                        </li>
+                                                <li class="tab-item " data-check="false">
+                            <a class="tab-link" href="#detail-info" data-iq-toggle="tab" data-iq-tab="prevent" id="detail-info-tab">
+    <span class="sidebar-heading-text"> Información del usuario </span>
+    <p>Por favor proporciona tus datos de contacto</p>
+</a>                        </li>
+                                                <li class="tab-item " data-check="false">
+                            <a class="tab-link confirm-page" href="#confirm" data-iq-toggle="tab" data-iq-tab="prevent" id="confirm-tab">
+    <span class="sidebar-heading-text"> Confirmación </span>
+    <p> Confirma tu cita </p>
+</a>                        </li>
+                                        </ul>
+                <div class="" style="margin-top: auto;">
+                    <button id="kivicare_logout_btn"
+                            class="iq-button iq-button-secondary w-100 mt-auto d-none">
+                        Cerrar sesión                    </button>
+                </div>
+            </div>
+            <div class="widget-pannel alert-relative">
+                <span id="kivicare_server_error_msg" class="alert alert-popup alert-danger alert-left error" style="display:none">&nbsp;</span>
+                <span id="kivicare_success_msg" class="alert alert-popup alert-success alert-left" style="display:none;"></span>
+                <div class="iq-card iq-card-sm tab-content" id="wizard-tab">
+                                                <div id="doctor"
+                                 class="iq-fade iq-tab-pannel active ">
+                                <form    id=""
+                                                                            action="#category"
+                                                                            data-prev="#">
+                                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-1">
+<div class="iq-kivi-tab-panel-title-animation">    
+<h3 class="iq-kivi-tab-panel-title">Seleccionar médico</h3>
+</div>
+    <div class="iq-kivi-search">
+        <svg width="18" height="18" class="iq-kivi-icon" viewBox="0 0 24 24" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+            <circle cx="11.7669" cy="11.7666" r="8.98856" stroke="#727d93" fill="none" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"></circle>
+            <path d="M18.0186 18.4851L21.5426 22" stroke="#727d93" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round"></path>
+        </svg>
+        <input type="text" class="iq-kivicare-form-control iq-search-bg-color"
+               placeholder="Buscar...." id="doctorSearch">
+    </div>
+</div>
+<hr>
+<div class="widget-content">
+    <div class="card-list-data text-center pt-2 pe-2" name="doctorLists" id="doctorLists">
+        <span class="loader-class" id="doctor_loader">
+                            <div class="double-lines-spinner"></div>
+                    </span>
+    </div>
+</div>
+    <div class="card-widget-footer">
+        <span id="kivicare_error_msg_doctor" class="alert alert-popup alert-danger alert-left error"
+            style="display:none">&nbsp;</span>
+        <div class="d-flex justify-content-end gap-1-5 " style="margin-left: auto;">
+                                        <button type="submit" name="submit" value="submit" data-step="next"
+                    class="iq-button iq-button-primary">Siguiente</button>
+                    </div>
+    </div>
+                                    </form>
+                            </div>
+                                                        <div id="category"
+                                 class="iq-fade iq-tab-pannel ">
+                                <form    id=""
+                                                                            action="#date-time"
+                                                                            data-prev="#doctor">
+                                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-1">
+    <div class="iq-kivi-tab-panel-title-animation">
+        <h3 class="iq-kivi-tab-panel-title">Seleccionar Servicio</h3>
+    </div>
+    <div class="iq-kivi-search">
+        <svg width="18" height="18" class="iq-kivi-icon" viewBox="0 0 24 24" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+            <circle cx="11.7669" cy="11.7666" r="8.98856" stroke="#727d93" fill="none" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"></circle>
+            <path d="M18.0186 18.4851L21.5426 22" stroke="#727d93" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round"></path>
+        </svg>
+        <input type="text" class="iq-kivicare-form-control iq-search-bg-color"
+               placeholder="Buscar...." id="serviceSearch">
+    </div>
+</div>
+<hr>
+<div class="widget-content">
+    <div class="card-list-data flex-column gap-2 pe-2" id="serviceLists" name="serviceLists">
+        <span class="loader-class">
+                            <div class="double-lines-spinner"></div>
+                    </span>
+    </div>
+</div>    <div class="card-widget-footer">
+        <span id="kivicare_error_msg_category" class="alert alert-popup alert-danger alert-left error"
+            style="display:none">&nbsp;</span>
+        <div class="d-flex justify-content-end gap-1-5 " style="margin-left: auto;">
+                            <button type="button" class="iq-button iq-button-secondary" id="iq-widget-back-button"
+                    data-step="prev">Volver</button>
+                                        <button type="submit" name="submit" value="submit" data-step="next"
+                    class="iq-button iq-button-primary">Siguiente</button>
+                    </div>
+    </div>
+                                    </form>
+                            </div>
+                                                        <div id="date-time"
+                                 class="iq-fade iq-tab-pannel ">
+                                <form    id=""
+                                                                            action="#file-uploads-custom"
+                                                                            data-prev="#category">
+                                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-1">
+    <div class="iq-kivi-tab-panel-title-animation">
+        <h3 class="iq-kivi-tab-panel-title"> Seleccionar fecha y hora </h3>
+    </div>
+        <div id="iq_kivi_timezone">
+        <span style="font-weight: bold; font-size: 0.9rem;">Zona horaria: </span>America/Caracas    </div>
+    <hr>
+</div>
+<div class="widget-content">    
+    <div class="d-grid grid-template-2 card-list-data iq-kivi-calendar-slot" id="datepicker-grid">
+        <input type="hidden" class="inline-flatpicker iq-inline-datepicker d-none" style="display:none">
+        <div class="time-slots" id="time-slot">
+            <div class="iq-card iq-bg-primary-light text-center" style="min-height: 100%; height:400px">
+                <h5 id="selectedDate" name="selectedDate">
+                    Horarios disponibles                </h5>
+                <div class="grid-template-3 iq-calendar-card" id="timeSlotLists" name="timeSlotLists" style="height:100%">
+
+                    <p class="loader-class">Por favor seleccione una fecha</p>
+                </div>
+            </div>
+        </div>
+        <span class="d-none" id="selectedAppointmentDate">
+        </span>
+    </div>
+    <div class="doctor-session-error loader-class">
+        <p class="">
+            La sesión del doctor seleccionado no está disponible en la clínica elegida, por favor selecciona otro doctor o clínica        </p>
+    </div>
+    <span class="loader-class doctor-session-loader" id="doctor_loader">
+           
+            <div class="double-lines-spinner"></div>
+            </span>
+</div>
+    <div class="card-widget-footer">
+        <span id="kivicare_error_msg_date_time" class="alert alert-popup alert-danger alert-left error"
+            style="display:none">&nbsp;</span>
+        <div class="d-flex justify-content-end gap-1-5 " style="margin-left: auto;">
+                            <button type="button" class="iq-button iq-button-secondary" id="iq-widget-back-button"
+                    data-step="prev">Volver</button>
+                                        <button type="submit" name="submit" value="submit" data-step="next"
+                    class="iq-button iq-button-primary">Siguiente</button>
+                    </div>
+    </div>
+                                    </form>
+                            </div>
+                                                        <div id="file-uploads-custom"
+                                 class="iq-fade iq-tab-pannel ">
+                                <form  enctype=&quot;multipart/form-data&quot;  id="kivicare-file-upload-form"
+                                                                            action="#detail-info"
+                                                                            data-prev="#date-time">
+                                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-1">
+<div class="iq-kivi-tab-panel-title-animation">
+    <h3 class="iq-kivi-tab-panel-title">Más sobre la cita</h3>
+    </div>
+</div>
+<hr>
+<div class="widget-content">
+    
+    <div class="card-list-data pt-2 pe-2 mb-3">
+            <div id="appointment-descriptions" >
+            <div class="form-group mb-2">
+                <label class="form-label"
+                       for="appointment-descriptions-field"> Descripción de la cita                </label>
+                <textarea class="iq-kivicare-form-control"
+                          id="appointment-descriptions-field"
+                          placeholder="Ingresa la descripción de la cita"></textarea>
+            </div>
+        </div>
+            <div>
+        <div id="file-upload" >
+                    </div>
+        <div  id="customFieldsListAppointment">
+
+        </div>
+    </div>
+    </div>
+</div>    <div class="card-widget-footer">
+        <span id="kivicare_error_msg" class="alert alert-popup alert-danger alert-left error"
+            style="display:none">&nbsp;</span>
+        <div class="d-flex justify-content-end gap-1-5 " style="margin-left: auto;">
+                            <button type="button" class="iq-button iq-button-secondary" id="iq-widget-back-button"
+                    data-step="prev">Volver</button>
+                                        <button type="submit" name="submit" value="submit" data-step="next"
+                    class="iq-button iq-button-primary">Siguiente</button>
+                    </div>
+    </div>
+                                    </form>
+                            </div>
+                                                        <div id="detail-info"
+                                 class="iq-fade iq-tab-pannel ">
+                                <form  enctype=&quot;multipart/form-data&quot;  id="kiviLoginRegister"
+                                                                            action="#confirm"
+                                                                            data-prev="#file-uploads-custom">
+                                    <style>
+.custom-control.custom-radio.custom-control-inline {
+    margin-right: 12px;
+}
+</style>
+<div class="d-flex align-items-center justify-content-between">
+    <div class="iq-kivi-tab-panel-title-animation">
+       <h3 class="iq-kivi-tab-panel-title"> Ingresa tus datos </h3>
+    </div>
+</div>
+<hr>
+<ul class="nav-tabs">
+    <li class="tab-item active">
+        <a href="#kc_register" class="tab-link" id="register-tab"
+           data-iq-toggle="tab"> Registrarse </a>
+    </li>
+    <li class="tab-item">
+        <a href="#kc_login" class="tab-link" id="login-tab"
+           data-iq-toggle="tab"> Iniciar sesión </a>
+    </li>
+</ul>
+<div class="widget-content">
+    <div id="login-register-panel" class="card-list-data">
+        <div id="kc_register" class="iq-tab-pannel kivicare-register-form-data iq-fade active authActive card-list" >
+            <div id="kivicare-register-form">
+                <div class="d-grid grid-template-2"  id="kivicare-register">
+                                        <input type="hidden" name="widgettype" value="new_appointment_widget" id="widgettype">
+                    <div class="form-group">
+                        <input type="hidden" id="registerClinicId">
+                        <label class="form-label" for="firstName">Nombre                            <span>*</span></label>
+                        <input type="text" name="first_name" class="iq-kivicare-form-control" id="firstName"
+                            placeholder="Ingresa tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="lastName"> Apellido                            <span>*</span></label>
+                        <input type="text" name="last_name" class="iq-kivicare-form-control" id="lastName"
+                            placeholder="Ingresa tu apellido" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="userEmail">Correo electrónico                            <span>*</span></label>
+                        <input type="email" name="user_email" class="iq-kivicare-form-control" id="userEmail"
+                            placeholder="Ingresa tu correo electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="userContact"> Contacto                            <span>*</span></label>
+                            <div class="contact-box-inline">
+                            
+                                <select name="country_code" class="iq-kivicare-form-control" id="CountryCode">
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+93&quot;,&quot;countryCode&quot;:&quot;AF&quot;}" >+93 - Afghanistan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+358&quot;,&quot;countryCode&quot;:&quot;AX&quot;}" >+358 - Aland Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+355&quot;,&quot;countryCode&quot;:&quot;AL&quot;}" >+355 - Albania</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+213&quot;,&quot;countryCode&quot;:&quot;DZ&quot;}" >+213 - Algeria</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1684&quot;,&quot;countryCode&quot;:&quot;AS&quot;}" >+1684 - AmericanSamoa</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+376&quot;,&quot;countryCode&quot;:&quot;AD&quot;}" >+376 - Andorra</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+244&quot;,&quot;countryCode&quot;:&quot;AO&quot;}" >+244 - Angola</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1264&quot;,&quot;countryCode&quot;:&quot;AI&quot;}" >+1264 - Anguilla</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+672&quot;,&quot;countryCode&quot;:&quot;AQ&quot;}" >+672 - Antarctica</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1268&quot;,&quot;countryCode&quot;:&quot;AG&quot;}" >+1268 - Antigua and Barbuda</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+54&quot;,&quot;countryCode&quot;:&quot;AR&quot;}" >+54 - Argentina</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+374&quot;,&quot;countryCode&quot;:&quot;AM&quot;}" >+374 - Armenia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+297&quot;,&quot;countryCode&quot;:&quot;AW&quot;}" >+297 - Aruba</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+61&quot;,&quot;countryCode&quot;:&quot;AU&quot;}" >+61 - Australia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+43&quot;,&quot;countryCode&quot;:&quot;AT&quot;}" >+43 - Austria</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+994&quot;,&quot;countryCode&quot;:&quot;AZ&quot;}" >+994 - Azerbaijan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1242&quot;,&quot;countryCode&quot;:&quot;BS&quot;}" >+1242 - Bahamas</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+973&quot;,&quot;countryCode&quot;:&quot;BH&quot;}" >+973 - Bahrain</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+880&quot;,&quot;countryCode&quot;:&quot;BD&quot;}" >+880 - Bangladesh</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1246&quot;,&quot;countryCode&quot;:&quot;BB&quot;}" >+1246 - Barbados</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+375&quot;,&quot;countryCode&quot;:&quot;BY&quot;}" >+375 - Belarus</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+32&quot;,&quot;countryCode&quot;:&quot;BE&quot;}" >+32 - Belgium</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+501&quot;,&quot;countryCode&quot;:&quot;BZ&quot;}" >+501 - Belize</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+229&quot;,&quot;countryCode&quot;:&quot;BJ&quot;}" >+229 - Benin</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1441&quot;,&quot;countryCode&quot;:&quot;BM&quot;}" >+1441 - Bermuda</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+975&quot;,&quot;countryCode&quot;:&quot;BT&quot;}" >+975 - Bhutan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+591&quot;,&quot;countryCode&quot;:&quot;BO&quot;}" >+591 - Bolivia, Plurinational State of</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+387&quot;,&quot;countryCode&quot;:&quot;BA&quot;}" >+387 - Bosnia and Herzegovina</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+267&quot;,&quot;countryCode&quot;:&quot;BW&quot;}" >+267 - Botswana</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+55&quot;,&quot;countryCode&quot;:&quot;BR&quot;}" >+55 - Brazil</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+246&quot;,&quot;countryCode&quot;:&quot;IO&quot;}" >+246 - British Indian Ocean Territory</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+673&quot;,&quot;countryCode&quot;:&quot;BN&quot;}" >+673 - Brunei Darussalam</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+359&quot;,&quot;countryCode&quot;:&quot;BG&quot;}" >+359 - Bulgaria</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+226&quot;,&quot;countryCode&quot;:&quot;BF&quot;}" >+226 - Burkina Faso</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+257&quot;,&quot;countryCode&quot;:&quot;BI&quot;}" >+257 - Burundi</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+855&quot;,&quot;countryCode&quot;:&quot;KH&quot;}" >+855 - Cambodia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+237&quot;,&quot;countryCode&quot;:&quot;CM&quot;}" >+237 - Cameroon</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1&quot;,&quot;countryCode&quot;:&quot;CA&quot;}" >+1 - Canada</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+238&quot;,&quot;countryCode&quot;:&quot;CV&quot;}" >+238 - Cape Verde</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+ 345&quot;,&quot;countryCode&quot;:&quot;KY&quot;}" >+ 345 - Cayman Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+236&quot;,&quot;countryCode&quot;:&quot;CF&quot;}" >+236 - Central African Republic</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+235&quot;,&quot;countryCode&quot;:&quot;TD&quot;}" >+235 - Chad</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+56&quot;,&quot;countryCode&quot;:&quot;CL&quot;}" >+56 - Chile</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+86&quot;,&quot;countryCode&quot;:&quot;CN&quot;}" >+86 - China</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+61&quot;,&quot;countryCode&quot;:&quot;CX&quot;}" >+61 - Christmas Island</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+61&quot;,&quot;countryCode&quot;:&quot;CC&quot;}" >+61 - Cocos (Keeling) Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+57&quot;,&quot;countryCode&quot;:&quot;CO&quot;}" >+57 - Colombia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+269&quot;,&quot;countryCode&quot;:&quot;KM&quot;}" >+269 - Comoros</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+242&quot;,&quot;countryCode&quot;:&quot;CG&quot;}" >+242 - Congo</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+243&quot;,&quot;countryCode&quot;:&quot;CD&quot;}" >+243 - Congo, The Democratic Republic of the Congo</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+682&quot;,&quot;countryCode&quot;:&quot;CK&quot;}" >+682 - Cook Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+506&quot;,&quot;countryCode&quot;:&quot;CR&quot;}" >+506 - Costa Rica</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+225&quot;,&quot;countryCode&quot;:&quot;CI&quot;}" >+225 - Cote d&#039;Ivoire</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+385&quot;,&quot;countryCode&quot;:&quot;HR&quot;}" >+385 - Croatia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+53&quot;,&quot;countryCode&quot;:&quot;CU&quot;}" >+53 - Cuba</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+357&quot;,&quot;countryCode&quot;:&quot;CY&quot;}" >+357 - Cyprus</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+420&quot;,&quot;countryCode&quot;:&quot;CZ&quot;}" >+420 - Czech Republic</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+45&quot;,&quot;countryCode&quot;:&quot;DK&quot;}" >+45 - Denmark</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+253&quot;,&quot;countryCode&quot;:&quot;DJ&quot;}" >+253 - Djibouti</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1767&quot;,&quot;countryCode&quot;:&quot;DM&quot;}" >+1767 - Dominica</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1809&quot;,&quot;countryCode&quot;:&quot;DO&quot;}" >+1809 - Dominican Republic</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1829&quot;,&quot;countryCode&quot;:&quot;DO&quot;}" >+1829 - Dominican Republic</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1849&quot;,&quot;countryCode&quot;:&quot;DO&quot;}" >+1849 - Dominican Republic</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+593&quot;,&quot;countryCode&quot;:&quot;EC&quot;}" >+593 - Ecuador</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+20&quot;,&quot;countryCode&quot;:&quot;EG&quot;}" >+20 - Egypt</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+503&quot;,&quot;countryCode&quot;:&quot;SV&quot;}" >+503 - El Salvador</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+240&quot;,&quot;countryCode&quot;:&quot;GQ&quot;}" >+240 - Equatorial Guinea</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+291&quot;,&quot;countryCode&quot;:&quot;ER&quot;}" >+291 - Eritrea</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+372&quot;,&quot;countryCode&quot;:&quot;EE&quot;}" >+372 - Estonia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+251&quot;,&quot;countryCode&quot;:&quot;ET&quot;}" >+251 - Ethiopia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+500&quot;,&quot;countryCode&quot;:&quot;FK&quot;}" >+500 - Falkland Islands (Malvinas)</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+298&quot;,&quot;countryCode&quot;:&quot;FO&quot;}" >+298 - Faroe Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+679&quot;,&quot;countryCode&quot;:&quot;FJ&quot;}" >+679 - Fiji</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+358&quot;,&quot;countryCode&quot;:&quot;FI&quot;}" >+358 - Finland</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+33&quot;,&quot;countryCode&quot;:&quot;FR&quot;}" >+33 - France</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+594&quot;,&quot;countryCode&quot;:&quot;GF&quot;}" >+594 - French Guiana</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+689&quot;,&quot;countryCode&quot;:&quot;PF&quot;}" >+689 - French Polynesia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+241&quot;,&quot;countryCode&quot;:&quot;GA&quot;}" >+241 - Gabon</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+220&quot;,&quot;countryCode&quot;:&quot;GM&quot;}" >+220 - Gambia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+995&quot;,&quot;countryCode&quot;:&quot;GE&quot;}" >+995 - Georgia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+49&quot;,&quot;countryCode&quot;:&quot;DE&quot;}" >+49 - Germany</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+233&quot;,&quot;countryCode&quot;:&quot;GH&quot;}" >+233 - Ghana</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+350&quot;,&quot;countryCode&quot;:&quot;GI&quot;}" >+350 - Gibraltar</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+30&quot;,&quot;countryCode&quot;:&quot;GR&quot;}" >+30 - Greece</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+299&quot;,&quot;countryCode&quot;:&quot;GL&quot;}" >+299 - Greenland</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1473&quot;,&quot;countryCode&quot;:&quot;GD&quot;}" >+1473 - Grenada</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+590&quot;,&quot;countryCode&quot;:&quot;GP&quot;}" >+590 - Guadeloupe</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1671&quot;,&quot;countryCode&quot;:&quot;GU&quot;}" >+1671 - Guam</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+502&quot;,&quot;countryCode&quot;:&quot;GT&quot;}" >+502 - Guatemala</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+44&quot;,&quot;countryCode&quot;:&quot;GG&quot;}" >+44 - Guernsey</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+224&quot;,&quot;countryCode&quot;:&quot;GN&quot;}" >+224 - Guinea</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+245&quot;,&quot;countryCode&quot;:&quot;GW&quot;}" >+245 - Guinea-Bissau</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+592&quot;,&quot;countryCode&quot;:&quot;GY&quot;}" >+592 - Guyana</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+509&quot;,&quot;countryCode&quot;:&quot;HT&quot;}" >+509 - Haiti</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+379&quot;,&quot;countryCode&quot;:&quot;VA&quot;}" >+379 - Holy See (Vatican City State)</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+504&quot;,&quot;countryCode&quot;:&quot;HN&quot;}" >+504 - Honduras</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+852&quot;,&quot;countryCode&quot;:&quot;HK&quot;}" >+852 - Hong Kong</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+36&quot;,&quot;countryCode&quot;:&quot;HU&quot;}" >+36 - Hungary</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+354&quot;,&quot;countryCode&quot;:&quot;IS&quot;}" >+354 - Iceland</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+91&quot;,&quot;countryCode&quot;:&quot;IN&quot;}" >+91 - India</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+62&quot;,&quot;countryCode&quot;:&quot;ID&quot;}" >+62 - Indonesia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+98&quot;,&quot;countryCode&quot;:&quot;IR&quot;}" >+98 - Iran, Islamic Republic of Persian Gulf</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+964&quot;,&quot;countryCode&quot;:&quot;IQ&quot;}" >+964 - Iraq</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+353&quot;,&quot;countryCode&quot;:&quot;IE&quot;}" >+353 - Ireland</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+44&quot;,&quot;countryCode&quot;:&quot;IM&quot;}" >+44 - Isle of Man</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+972&quot;,&quot;countryCode&quot;:&quot;IL&quot;}" >+972 - Israel</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+39&quot;,&quot;countryCode&quot;:&quot;IT&quot;}" >+39 - Italy</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1876&quot;,&quot;countryCode&quot;:&quot;JM&quot;}" >+1876 - Jamaica</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+81&quot;,&quot;countryCode&quot;:&quot;JP&quot;}" >+81 - Japan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+44&quot;,&quot;countryCode&quot;:&quot;JE&quot;}" >+44 - Jersey</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+962&quot;,&quot;countryCode&quot;:&quot;JO&quot;}" >+962 - Jordan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+77&quot;,&quot;countryCode&quot;:&quot;KZ&quot;}" >+77 - Kazakhstan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+254&quot;,&quot;countryCode&quot;:&quot;KE&quot;}" >+254 - Kenya</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+686&quot;,&quot;countryCode&quot;:&quot;KI&quot;}" >+686 - Kiribati</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+850&quot;,&quot;countryCode&quot;:&quot;KP&quot;}" >+850 - Korea, Democratic People&#039;s Republic of Korea</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+82&quot;,&quot;countryCode&quot;:&quot;KR&quot;}" >+82 - Korea, Republic of South Korea</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+383&quot;,&quot;countryCode&quot;:&quot;XK&quot;}" >+383 - Kosovo</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+965&quot;,&quot;countryCode&quot;:&quot;KW&quot;}" >+965 - Kuwait</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+996&quot;,&quot;countryCode&quot;:&quot;KG&quot;}" >+996 - Kyrgyzstan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+856&quot;,&quot;countryCode&quot;:&quot;LA&quot;}" >+856 - Laos</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+371&quot;,&quot;countryCode&quot;:&quot;LV&quot;}" >+371 - Latvia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+961&quot;,&quot;countryCode&quot;:&quot;LB&quot;}" >+961 - Lebanon</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+266&quot;,&quot;countryCode&quot;:&quot;LS&quot;}" >+266 - Lesotho</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+231&quot;,&quot;countryCode&quot;:&quot;LR&quot;}" >+231 - Liberia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+218&quot;,&quot;countryCode&quot;:&quot;LY&quot;}" >+218 - Libyan Arab Jamahiriya</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+423&quot;,&quot;countryCode&quot;:&quot;LI&quot;}" >+423 - Liechtenstein</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+370&quot;,&quot;countryCode&quot;:&quot;LT&quot;}" >+370 - Lithuania</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+352&quot;,&quot;countryCode&quot;:&quot;LU&quot;}" >+352 - Luxembourg</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+853&quot;,&quot;countryCode&quot;:&quot;MO&quot;}" >+853 - Macao</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+389&quot;,&quot;countryCode&quot;:&quot;MK&quot;}" >+389 - Macedonia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+261&quot;,&quot;countryCode&quot;:&quot;MG&quot;}" >+261 - Madagascar</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+265&quot;,&quot;countryCode&quot;:&quot;MW&quot;}" >+265 - Malawi</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+60&quot;,&quot;countryCode&quot;:&quot;MY&quot;}" >+60 - Malaysia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+960&quot;,&quot;countryCode&quot;:&quot;MV&quot;}" >+960 - Maldives</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+223&quot;,&quot;countryCode&quot;:&quot;ML&quot;}" >+223 - Mali</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+356&quot;,&quot;countryCode&quot;:&quot;MT&quot;}" >+356 - Malta</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+692&quot;,&quot;countryCode&quot;:&quot;MH&quot;}" >+692 - Marshall Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+596&quot;,&quot;countryCode&quot;:&quot;MQ&quot;}" >+596 - Martinique</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+222&quot;,&quot;countryCode&quot;:&quot;MR&quot;}" >+222 - Mauritania</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+230&quot;,&quot;countryCode&quot;:&quot;MU&quot;}" >+230 - Mauritius</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+262&quot;,&quot;countryCode&quot;:&quot;YT&quot;}" >+262 - Mayotte</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+52&quot;,&quot;countryCode&quot;:&quot;MX&quot;}" >+52 - Mexico</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+691&quot;,&quot;countryCode&quot;:&quot;FM&quot;}" >+691 - Micronesia, Federated States of Micronesia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+373&quot;,&quot;countryCode&quot;:&quot;MD&quot;}" >+373 - Moldova</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+377&quot;,&quot;countryCode&quot;:&quot;MC&quot;}" >+377 - Monaco</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+976&quot;,&quot;countryCode&quot;:&quot;MN&quot;}" >+976 - Mongolia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+382&quot;,&quot;countryCode&quot;:&quot;ME&quot;}" >+382 - Montenegro</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1664&quot;,&quot;countryCode&quot;:&quot;MS&quot;}" >+1664 - Montserrat</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+212&quot;,&quot;countryCode&quot;:&quot;MA&quot;}" >+212 - Morocco</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+258&quot;,&quot;countryCode&quot;:&quot;MZ&quot;}" >+258 - Mozambique</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+95&quot;,&quot;countryCode&quot;:&quot;MM&quot;}" >+95 - Myanmar</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+264&quot;,&quot;countryCode&quot;:&quot;NA&quot;}" >+264 - Namibia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+674&quot;,&quot;countryCode&quot;:&quot;NR&quot;}" >+674 - Nauru</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+977&quot;,&quot;countryCode&quot;:&quot;NP&quot;}" >+977 - Nepal</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+31&quot;,&quot;countryCode&quot;:&quot;NL&quot;}" >+31 - Netherlands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+599&quot;,&quot;countryCode&quot;:&quot;AN&quot;}" >+599 - Netherlands Antilles</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+687&quot;,&quot;countryCode&quot;:&quot;NC&quot;}" >+687 - New Caledonia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+64&quot;,&quot;countryCode&quot;:&quot;NZ&quot;}" >+64 - New Zealand</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+505&quot;,&quot;countryCode&quot;:&quot;NI&quot;}" >+505 - Nicaragua</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+227&quot;,&quot;countryCode&quot;:&quot;NE&quot;}" >+227 - Niger</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+234&quot;,&quot;countryCode&quot;:&quot;NG&quot;}" >+234 - Nigeria</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+683&quot;,&quot;countryCode&quot;:&quot;NU&quot;}" >+683 - Niue</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+672&quot;,&quot;countryCode&quot;:&quot;NF&quot;}" >+672 - Norfolk Island</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1670&quot;,&quot;countryCode&quot;:&quot;MP&quot;}" >+1670 - Northern Mariana Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+47&quot;,&quot;countryCode&quot;:&quot;NO&quot;}" >+47 - Norway</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+968&quot;,&quot;countryCode&quot;:&quot;OM&quot;}" >+968 - Oman</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+92&quot;,&quot;countryCode&quot;:&quot;PK&quot;}" >+92 - Pakistan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+680&quot;,&quot;countryCode&quot;:&quot;PW&quot;}" >+680 - Palau</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+970&quot;,&quot;countryCode&quot;:&quot;PS&quot;}" >+970 - Palestinian Territory, Occupied</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+507&quot;,&quot;countryCode&quot;:&quot;PA&quot;}" >+507 - Panama</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+675&quot;,&quot;countryCode&quot;:&quot;PG&quot;}" >+675 - Papua New Guinea</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+595&quot;,&quot;countryCode&quot;:&quot;PY&quot;}" >+595 - Paraguay</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+51&quot;,&quot;countryCode&quot;:&quot;PE&quot;}" >+51 - Peru</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+63&quot;,&quot;countryCode&quot;:&quot;PH&quot;}" >+63 - Philippines</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+872&quot;,&quot;countryCode&quot;:&quot;PN&quot;}" >+872 - Pitcairn</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+48&quot;,&quot;countryCode&quot;:&quot;PL&quot;}" >+48 - Poland</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+351&quot;,&quot;countryCode&quot;:&quot;PT&quot;}" >+351 - Portugal</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1939&quot;,&quot;countryCode&quot;:&quot;PR&quot;}" >+1939 - Puerto Rico</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+974&quot;,&quot;countryCode&quot;:&quot;QA&quot;}" >+974 - Qatar</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+40&quot;,&quot;countryCode&quot;:&quot;RO&quot;}" >+40 - Romania</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+7&quot;,&quot;countryCode&quot;:&quot;RU&quot;}" >+7 - Russia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+250&quot;,&quot;countryCode&quot;:&quot;RW&quot;}" >+250 - Rwanda</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+262&quot;,&quot;countryCode&quot;:&quot;RE&quot;}" >+262 - Reunion</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+590&quot;,&quot;countryCode&quot;:&quot;BL&quot;}" >+590 - Saint Barthelemy</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+290&quot;,&quot;countryCode&quot;:&quot;SH&quot;}" >+290 - Saint Helena, Ascension and Tristan Da Cunha</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1869&quot;,&quot;countryCode&quot;:&quot;KN&quot;}" >+1869 - Saint Kitts and Nevis</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1758&quot;,&quot;countryCode&quot;:&quot;LC&quot;}" >+1758 - Saint Lucia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+590&quot;,&quot;countryCode&quot;:&quot;MF&quot;}" >+590 - Saint Martin</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+508&quot;,&quot;countryCode&quot;:&quot;PM&quot;}" >+508 - Saint Pierre and Miquelon</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1784&quot;,&quot;countryCode&quot;:&quot;VC&quot;}" >+1784 - Saint Vincent and the Grenadines</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+685&quot;,&quot;countryCode&quot;:&quot;WS&quot;}" >+685 - Samoa</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+378&quot;,&quot;countryCode&quot;:&quot;SM&quot;}" >+378 - San Marino</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+239&quot;,&quot;countryCode&quot;:&quot;ST&quot;}" >+239 - Sao Tome and Principe</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+966&quot;,&quot;countryCode&quot;:&quot;SA&quot;}" >+966 - Saudi Arabia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+221&quot;,&quot;countryCode&quot;:&quot;SN&quot;}" >+221 - Senegal</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+381&quot;,&quot;countryCode&quot;:&quot;RS&quot;}" >+381 - Serbia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+248&quot;,&quot;countryCode&quot;:&quot;SC&quot;}" >+248 - Seychelles</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+232&quot;,&quot;countryCode&quot;:&quot;SL&quot;}" >+232 - Sierra Leone</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+65&quot;,&quot;countryCode&quot;:&quot;SG&quot;}" >+65 - Singapore</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+421&quot;,&quot;countryCode&quot;:&quot;SK&quot;}" >+421 - Slovakia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+386&quot;,&quot;countryCode&quot;:&quot;SI&quot;}" >+386 - Slovenia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+677&quot;,&quot;countryCode&quot;:&quot;SB&quot;}" >+677 - Solomon Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+252&quot;,&quot;countryCode&quot;:&quot;SO&quot;}" >+252 - Somalia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+27&quot;,&quot;countryCode&quot;:&quot;ZA&quot;}" >+27 - South Africa</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+211&quot;,&quot;countryCode&quot;:&quot;SS&quot;}" >+211 - South Sudan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+500&quot;,&quot;countryCode&quot;:&quot;GS&quot;}" >+500 - South Georgia and the South Sandwich Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+34&quot;,&quot;countryCode&quot;:&quot;ES&quot;}" >+34 - Spain</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+94&quot;,&quot;countryCode&quot;:&quot;LK&quot;}" >+94 - Sri Lanka</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+249&quot;,&quot;countryCode&quot;:&quot;SD&quot;}" >+249 - Sudan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+597&quot;,&quot;countryCode&quot;:&quot;SR&quot;}" >+597 - Suriname</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+47&quot;,&quot;countryCode&quot;:&quot;SJ&quot;}" >+47 - Svalbard and Jan Mayen</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+268&quot;,&quot;countryCode&quot;:&quot;SZ&quot;}" >+268 - Swaziland</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+46&quot;,&quot;countryCode&quot;:&quot;SE&quot;}" >+46 - Sweden</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+41&quot;,&quot;countryCode&quot;:&quot;CH&quot;}" >+41 - Switzerland</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+963&quot;,&quot;countryCode&quot;:&quot;SY&quot;}" >+963 - Syrian Arab Republic</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+886&quot;,&quot;countryCode&quot;:&quot;TW&quot;}" >+886 - Taiwan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+992&quot;,&quot;countryCode&quot;:&quot;TJ&quot;}" >+992 - Tajikistan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+255&quot;,&quot;countryCode&quot;:&quot;TZ&quot;}" >+255 - Tanzania, United Republic of Tanzania</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+66&quot;,&quot;countryCode&quot;:&quot;TH&quot;}" >+66 - Thailand</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+670&quot;,&quot;countryCode&quot;:&quot;TL&quot;}" >+670 - Timor-Leste</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+228&quot;,&quot;countryCode&quot;:&quot;TG&quot;}" >+228 - Togo</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+690&quot;,&quot;countryCode&quot;:&quot;TK&quot;}" >+690 - Tokelau</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+676&quot;,&quot;countryCode&quot;:&quot;TO&quot;}" >+676 - Tonga</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1868&quot;,&quot;countryCode&quot;:&quot;TT&quot;}" >+1868 - Trinidad and Tobago</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+216&quot;,&quot;countryCode&quot;:&quot;TN&quot;}" >+216 - Tunisia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+90&quot;,&quot;countryCode&quot;:&quot;TR&quot;}" >+90 - Turkey</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+993&quot;,&quot;countryCode&quot;:&quot;TM&quot;}" >+993 - Turkmenistan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1649&quot;,&quot;countryCode&quot;:&quot;TC&quot;}" >+1649 - Turks and Caicos Islands</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+688&quot;,&quot;countryCode&quot;:&quot;TV&quot;}" >+688 - Tuvalu</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+256&quot;,&quot;countryCode&quot;:&quot;UG&quot;}" >+256 - Uganda</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+380&quot;,&quot;countryCode&quot;:&quot;UA&quot;}" >+380 - Ukraine</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+971&quot;,&quot;countryCode&quot;:&quot;AE&quot;}" >+971 - United Arab Emirates</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+44&quot;,&quot;countryCode&quot;:&quot;GB&quot;}" >+44 - United Kingdom</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1&quot;,&quot;countryCode&quot;:&quot;US&quot;}" selected>+1 - United States</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+598&quot;,&quot;countryCode&quot;:&quot;UY&quot;}" >+598 - Uruguay</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+998&quot;,&quot;countryCode&quot;:&quot;UZ&quot;}" >+998 - Uzbekistan</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+678&quot;,&quot;countryCode&quot;:&quot;VU&quot;}" >+678 - Vanuatu</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+58&quot;,&quot;countryCode&quot;:&quot;VE&quot;}" >+58 - Venezuela, Bolivarian Republic of Venezuela</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+84&quot;,&quot;countryCode&quot;:&quot;VN&quot;}" >+84 - Vietnam</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1284&quot;,&quot;countryCode&quot;:&quot;VG&quot;}" >+1284 - Virgin Islands, British</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+1340&quot;,&quot;countryCode&quot;:&quot;VI&quot;}" >+1340 - Virgin Islands, U.S.</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+681&quot;,&quot;countryCode&quot;:&quot;WF&quot;}" >+681 - Wallis and Futuna</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+967&quot;,&quot;countryCode&quot;:&quot;YE&quot;}" >+967 - Yemen</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+260&quot;,&quot;countryCode&quot;:&quot;ZM&quot;}" >+260 - Zambia</option>
+                                                                            <option value="{&quot;countryCallingCode&quot;:&quot;+263&quot;,&quot;countryCode&quot;:&quot;ZW&quot;}" >+263 - Zimbabwe</option>
+                                                                    </select>
+                            
+
+                            <input type="tel" name="mobile_number" class="iq-kivicare-form-control" id="userContact" placeholder="Ingresa tu número de contacto" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="gender">Género                            <span>*</span></label>
+                        <div class="d-flex flex-wrap">
+                            <div class="custom-control custom-radio custom-control-inline">
+                                <input type="radio" id="male" name="gender" value="male" class="custom-control-input" required>
+                                <label class="custom-control-label" for="male">Masculino</label>
+                            </div>
+                            <div class="custom-control custom-radio custom-control-inline">
+                                <input type="radio" id="female" name="gender" value="female" class="custom-control-input">
+                                <label class="custom-control-label" for="female">Femenino</label>
+                            </div>
+                            <div class="custom-control custom-radio custom-control-inline" id="otherGenderOption">
+                                <input type="radio" id="other" name="gender" value="other" class="custom-control-input">
+                                <label class="custom-control-label" for="other">Otro</label>
+                            </div>
+                        </div>
+                    </div>
+
+                                    </div>
+                <div  id="customFieldsList">
+
+                    
+                </div>
+            </div>
+        </div>
+        <div id="kc_login" class="iq-tab-pannel kivicare-login-form-data iq-fade authActive" >
+            <div id="kivicare-login-form">
+                <div class="d-grid grid-template-2" id="kivicare-login">
+                    <div class="form-group">
+                        <label class="form-label" for="loginUsername">Usuario o correo electrónico                            <span>*</span></label>
+                        <input type="text" name="username" class="iq-kivicare-form-control" id="loginUsername"
+                            placeholder="Ingresa tu usuario o correo electrónico" >
+                    </div>                  
+                    <div class="form-group">
+                        <label class="form-label" for="loginPassword">Contraseña                            <span>*</span></label>
+                        <div class="password-container" style="position: relative;">
+                        <input type="password" name="password" class="iq-kivicare-form-control" id="loginPassword" placeholder="***********" >
+                        <i class="password-toggle fas fa-eye" id="togglePassword" style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%); cursor: pointer;"></i>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="d-flex justify-content-end w-100">
+                    <a href="http://iss.test/wp-login.php?action=lostpassword" target="_blank" class="iq-color-secondary"><i>¿Olvidaste tu contraseña?</i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <div class="card-widget-footer">
+        <span id="kivicare_error_msg_login_register" class="alert alert-popup alert-danger alert-left error"
+            style="display:none">&nbsp;</span>
+        <div class="d-flex justify-content-end gap-1-5 " style="margin-left: auto;">
+                            <button type="button" class="iq-button iq-button-secondary" id="iq-widget-back-button"
+                    data-step="prev">Volver</button>
+                                        <button type="submit" name="submit" value="submit" data-step="next"
+                    class="iq-button iq-button-primary">Registrarse</button>
+                    </div>
+    </div>
+                                    </form>
+                            </div>
+                                                        <div id="confirm" class="iq-fade iq-tab-pannel">
+                                <form id="confirm_detail_form" action="#confirmed"
+                                      data-prev="#clinic">
+                                    <div class="iq-kivi-tab-panel-title-animation">
+<h3 class="iq-kivi-tab-panel-title"> Detalle de Confirmación </h3>
+</div>
+<hr>
+<div class="widget-content" style="position: relative">
+    <div class="kivi-row card-list-data d-none" id="kivi_confirm_page" style="height: 470px; position:absolute;">
+        
+    </div>
+    
+    <span id="confirm_loader" class="kivi-overlay-spinner" style="position:absolute;top:40%;left:40%">
+                    <div class="double-lines-spinner"></div>
+            </span>
+</div>    <div class="card-widget-footer">
+        <span id="kivicare_error_msg_confirm" class="alert alert-popup alert-danger alert-left error"
+            style="display:none">&nbsp;</span>
+        <div class="d-flex justify-content-end gap-1-5 " style="margin-left: auto;">
+                            <button type="button" class="iq-button iq-button-secondary" id="iq-widget-back-button"
+                    data-step="prev">Volver</button>
+                                        <button type="submit" name="submit" value="submit" data-step="next"
+                    class="iq-button iq-button-primary">Confirmar</button>
+                    </div>
+    </div>
+                                    </form>
+                            </div>
+                                                        <div id="confirmed" class="iq-fade iq-tab-pannel">
+                                <div class="text-center">
+    <div class="my-4 d-flex justify-content-center">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="48.5" fill="#13C39C" stroke="#25FFAE" stroke-width="3"/>
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M75.1743 34.1417L46.514 69.977L24 51.2131L28.2479 46.1156L45.5582 60.5386L69.9971 30L75.1743 34.1417Z"
+                  fill="white"/>
+        </svg>
+    </div>
+    <div>
+        <h2>¡Tu cita ha sido reservada con éxito!</h2>
+                    <h6 class="iq-color-body my-3 fw-normal kc-check-email">Por favor revisa tu correo electrónico para la verificación</h6>
+                </div>
+    <hr class="my-4 kc-confirmation-hr">
+    <div class="d-flex flex-wrap gap-1 justify-content-center kc-confirmation-buttons">
+                <a href="/appointment/">
+            <button type="button"
+                    class="iq-button iq-button-primary">Reservar más citas            </button>
+        </a>
+                    <button type="button" id='kivicare_print_detail'
+                    class="iq-button iq-button-secondary d-none">Imprimir detalles            </button>
+                    <button type="button" class="iq-button iq-button-primary d-none"  id="kivicare_add_to_calendar">
+            Agregar al calendario        </button>
+        <add-to-calendar-button
+            name="Title"
+            options="'Apple','Google'"
+            location="World Wide Web"
+            startDate="2024-03-15"
+            endDate="2024-03-15"
+            startTime="10:15"
+            endTime="23:30"
+            timeZone="America/Los_Angeles"
+        ></add-to-calendar-button>
+    </div>
+</div>                            </div>
+                                            </div>
+            </div>
+        </div>
+    </div>
+    <span id="kivicare-main-page-loader" style="background:#fff; display: flex;align-items: center;justify-content: center;">
+                          <div class="double-lines-spinner"></div>
+               </span>
+    
+</div>
+
+
+<script>
+            var bookAppointmentWidgetData = {"ajax_url":"http:\/\/iss.test\/wp-admin\/admin-ajax.php","ajax_post_nonce":"a0624c6533","ajax_get_nonce":"53706ea391","message":{"route_not_found":"Ruta no encontrada","internal_server_msg":"Error interno del servidor","loading":"Cargando....","logout":"Cerrar sesi\u00f3n","login":"Iniciar sesi\u00f3n","register":"Registrarse","select_clinic":"Seleccionar cl\u00ednica","select_doctor":"Seleccionar m\u00e9dico","select_category":"Seleccionar categor\u00eda","select_date_and_time":"Seleccionar fecha y hora","select_payment_mode":"Seleccionar m\u00e9todo de pago","please_select_date":"Por favor seleccione una fecha","no_doctor_available":"No hay m\u00e9dicos disponibles","no_clinic_available":"No hay cl\u00ednicas disponibles","no_service_available":"No hay servicios disponibles","next":"Siguiente","confirm":"Confirmar","full_calendar":{"weekdays":{"shorthand":["Dom","Lun","Mar","Mi\u00e9","Jue","Vie","S\u00e1b"],"longhand":["Domingo","Lunes","Martes","Mi\u00e9rcoles","Jueves","Viernes","S\u00e1bado"]},"months":{"shorthand":["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],"longhand":["Enero","Febrero","Marzo","Abril","May","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"]}}},"print_confirm_page":"off","user_login":false,"popup_appointment_book":false,"google_recaptcha_enable":false,"google_recatcha_site_key":"","extra_tab_show":true,"preselected_doctor":"0","preselected_service":"0","preselected_clinic_id":"1","preselected_single_doctor_id":"","preselected_single_clinic_id":"1","selected_service_id_data":null,"restriction_data":{"pre_book":0,"post_book":365,"only_same_day_book":"off"},"loader_by_image":false,"loader_image_url":"http:\/\/iss.test\/wp-content\/plugins\/kivicare-clinic-management-system\/assets\/images\/circles-menu-1.gif","pro_plugin_active":"1","current_user_id":"0","first_payment_method":"paymentOffline","skip_service_when_single":"false","allowed_file_size":2147483648,"pageId":8};
+  
+                document.documentElement.style.setProperty("--iq-primary", '#000000');
+                    document.documentElement.style.setProperty("--iq-primary-dark", '#002680');
+                document.documentElement.style.setProperty("--iq-secondary", '#f68685');
+                document.documentElement.style.setProperty("--iq-secondary-dark", '#df504e');
+        
+    if(bookAppointmentWidgetData.popup_appointment_book){
+        kcAppointmentBookJsContent("#kivi-appointment-widget-3e7af481-9963-4acc-9175-8197514c3846");
+    }else{
+        document.addEventListener('readystatechange', event => {
+            if (event.target.readyState === "complete") {
+                // jQuery('#CountryCode').select2({
+                //     dropdownParent: jQuery('.contact-box-inline'),
+                //     templateSelection: function(data, container) {
+                //         var countrycodedata = JSON.parse(data.id);
+                //         return countrycodedata.countryCallingCode;
+                //     }
+                // });
+                'use strict';
+                kcAppointmentBookJsContent("#kivi-appointment-widget-3e7af481-9963-4acc-9175-8197514c3846");
+                (function($) {
+                    const get = (route, data, frontEnd = false) => {
+                        data._ajax_nonce = bookAppointmentWidgetData.ajax_get_nonce;
+                        validateBookAppointmentWidgetData(bookAppointmentWidgetData);
+                        let url = bookAppointmentWidgetData.ajax_url;
+                        if (data.action === undefined) {
+                            url = bookAppointmentWidgetData.ajax_url + '?action=ajax_get';
+                        }
+
+                        if (route === undefined) {
+                            return false
+                        }
+
+                        url = url + '&route_name=' + route;
+                        return new Promise((resolve, reject) => {
+                            axios.get(url, {
+                                    params: data
+                                })
+                                .then((data) => {
+                                    if (data.data.status_code !== undefined && data.data.status_code === 403) {
+                                        kivicareShowErrorMessage('kivicare_server_error_msg', '');
+                                    }
+                                    resolve(data)
+                                })
+                                .catch((error) => {
+                                    reject(error)
+                                    kivicareShowErrorMessage('kivicare_server_error_msg', '');
+                                });
+                        })
+                    }
+
+                    // getUserRegistrationFormData();
+
+
+                    // function getUserRegistrationFormData() {
+                    //     get('get_user_registration_form_settings_data', {})
+                    //         .then((response) => {
+                    //             console.log(response.data.data.userRegistrationFormSettingData);
+                    //             if (response.data.status !== undefined && response.data.status === true) {
+                    //                 let userRegistrationFormSettingData = response.data.data.userRegistrationFormSettingData;
+                    //                 if (userRegistrationFormSettingData === 'on') {                                   
+                    //                     $('#otherGenderOption').show();
+                    //                 } else {
+                                        
+                    //                     $('#otherGenderOption').hide();
+                    //                 }
+                    //                 return response.data.data.userRegistrationFormSettingData;
+                    //             }
+                    //         })
+                    //         .catch((error) => {
+                    //             console.log(error);
+                    //             displayErrorMessage(this.formTranslation.common.internal_server_error);
+                    //         })
+                    // }
+
+                    $('#kc_login').on('click', '#togglePassword', function() {
+                        var passwordInput = $(this).siblings('input[type="password"], input[type="text"]');
+                        var toggleIcon = $(this);
+
+                        if (passwordInput.attr('type') === 'password') {
+                            passwordInput.attr('type', 'text');
+                            toggleIcon.removeClass('fa-eye').addClass('fa-eye-slash');
+                        } else {
+                            passwordInput.attr('type', 'password');
+                            toggleIcon.removeClass('fa-eye-slash').addClass('fa-eye');
+                        }
+                    });
+
+                })(window.jQuery)
+            }
+        })
+    }
+</script>
+
+		
+			</div>
+
+	
+</main>
+
+	<footer data-rocket-location-hash="de14a9a170938eb8c196c0392cf14a02" id="site-footer" class="site-footer dynamic-footer footer-has-copyright">
+	<div data-rocket-location-hash="5d4249b41ba6675fe1edf2182c69c750" class="footer-inner">
+		<div data-rocket-location-hash="0cf01e721ae90a051e0ede2ad52812cf" class="site-branding show-logo">
+							<p class="site-description show">
+					Telemedicina				</p>
+					</div>
+
+		
+					<div data-rocket-location-hash="18ef303406d94dfc6450cc75d6c9953a" class="copyright show">
+				<p>Todos los derechos reservados</p>
+			</div>
+			</div>
+</footer>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/hello-elementor\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+			<link rel='stylesheet' id='country-code-select2-css-css' href='http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/css/select2.min.css?ver=3.6.13' media='' />
+<link data-minify="1" rel='stylesheet' id='kc_font_awesome-css' href='http://iss.test/wp-content/cache/min/1/wp-content/plugins/kivicare-clinic-management-system/assets/css/font-awesome-all.min.css?ver=1762969047' media='' />
+<link rel='stylesheet' id='kc_flatpicker-css' href='http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/css/flatpicker.min.css?ver=3.6.13' media='' />
+<link rel='stylesheet' id='kc_calendar-css' href='http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/css/calendar.min.css?ver=3.6.13' media='' />
+<script id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"\/(?:.+\/)?feed(?:\/(?:.+\/?)?)?$|\/(?:.+\/)?embed\/|\/(index.php\/)?(.*)wp-json(\/.*|$)|\/refer\/|\/go\/|\/recommend\/|\/recommends\/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"http:\/\/iss.test","onHoverDelay":"100","rateThrottle":"3"};
+</script>
+<script id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+</script>
+<script data-minify="1" src="http://iss.test/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=1762523550" id="hello-theme-frontend-js"></script>
+<script src="http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/js/select2.min.js?ver=3.6.13" id="country-code-select2-js-js"></script>
+<script src="http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/js/axios.min.js?ver=3.6.13" id="kc_axios-js"></script>
+<script src="http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/js/flatpicker.min.js?ver=3.6.13" id="kc_flatpicker-js"></script>
+<script src="http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/js/jquery-print.min.js?ver=3.6.13" id="kc_print-js"></script>
+<script src="http://iss.test/wp-content/plugins/kivicare-clinic-management-system/assets/js/calendar.min.js?ver=3.6.13" id="kc_calendar-js"></script>
+<script data-minify="1" src="http://iss.test/wp-content/cache/min/1/wp-content/plugins/kivicare-clinic-management-system/assets/js/book-appointment-widget.js?ver=1762969047" id="kc_bookappointment_widget-js"></script>
+
+<script>var rocket_beacon_data = {"ajax_url":"http:\/\/iss.test\/wp-admin\/admin-ajax.php","nonce":"64d483745c","url":"http:\/\/iss.test\/appointment","is_mobile":false,"width_threshold":1600,"height_threshold":700,"delay":500,"debug":null,"status":{"atf":true,"lrc":true,"preconnect_external_domain":true},"elements":"img, video, picture, p, main, div, li, svg, section, header, span","lrc_threshold":1800,"preconnect_external_domain_elements":["link","script","iframe"],"preconnect_external_domain_exclusions":["static.cloudflareinsights.com","rel=\"profile\"","rel=\"preconnect\"","rel=\"dns-prefetch\"","rel=\"icon\""]}</script><script data-name="wpr-wpr-beacon" src='http://iss.test/wp-content/plugins/wp-rocket/assets/js/wpr-beacon.min.js' async></script></body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1763078450 -->

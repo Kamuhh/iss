@@ -1,0 +1,140 @@
+/* Estilos para la Modal de Resumen de Atención */
+
+.kc-modal-summary {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.kc-modal-summary .kc-modal__dialog {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    max-height: 90vh;
+}
+
+.kc-modal-summary .kc-modal__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.kc-modal-summary .kc-modal__header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.kc-modal-summary .kc-modal__close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    color: #888;
+    padding: 0;
+}
+.kc-modal-summary .kc-modal__close:hover {
+    color: #000;
+}
+
+.kc-modal-summary .kc-modal__body {
+    padding: 24px;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.kc-modal-summary .kc-card {
+    border: 1px solid #e8e8e8;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.kc-modal-summary .kc-card__header {
+    background-color: #f9f9f9;
+    padding: 12px 16px;
+    font-weight: 600;
+    border-bottom: 1px solid #e8e8e8;
+    border-radius: 4px 4px 0 0;
+}
+
+.kc-modal-summary .kc-card__body {
+    padding: 16px;
+}
+
+.kc-modal-summary .kc-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.kc-modal-summary .kc-grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.kc-modal-summary .kc-grid-span-3 {
+    grid-column: 1 / -1;
+}
+
+.kc-modal-summary .kc-list {
+    list-style: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.kc-modal-summary .kc-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.kc-modal-summary .kc-table th,
+.kc-modal-summary .kc-table td {
+    border: 1px solid #e8e8e8;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.kc-modal-summary .kc-table th {
+    background-color: #f9f9f9;
+    font-weight: 600;
+}
+
+.kc-modal-summary .kc-modal__footer {
+    padding: 16px 24px;
+    border-top: 1px solid #e8e8e8;
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.kc-modal-summary .kc-nowrap {
+    white-space: nowrap;
+}
+
+/* Alineación de íconos en botones del footer */
+.kc-modal-summary .kc-modal__footer .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px; /* Espacio entre el ícono y el texto */
+}
+
+.kc-modal-summary .kc-modal__footer .button .dashicons {
+    font-size: 18px; /* Ajustar si es necesario */
+    line-height: 1;
+}
